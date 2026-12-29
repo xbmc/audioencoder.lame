@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-04-07 16:57+0000\n"
+"PO-Revision-Date: 2026-12-29 07:58+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-audio-decodersencoders/audioencoder-lame/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "LAME is a high quality MPEG Audio Layer III (MP3)"
@@ -23,7 +23,7 @@ msgstr "LAME är ett högkvalitativt MPEG Audio Layer III (MP3)"
 
 msgctxt "Addon Description"
 msgid "It use LAME, the high quality MPEG Audio Layer III (MP3) encoder licensed under the LGPL."
-msgstr "Den använder LAME, den högkvalitativa MPEG Audio Layer III-kodaren (MP3) licensierad under LGPL."
+msgstr "Använder LAME, den högkvalitativa MPEG Audio Layer III-kodaren (MP3), licensierad under LGPL."
 
 #. Settings label to select wanted preset of MP3 encoding, possible selection values defined with id's 30002, 30003, 30004 and 30005
 msgctxt "#30000"
@@ -73,7 +73,7 @@ msgstr "{0:d} kHz"
 #. Setting to select used ID3 version for created mp3's
 msgctxt "#30009"
 msgid "Used ID3 tag version"
-msgstr "Använd version av ID3-tagg"
+msgstr "Använd ID3-taggversion"
 
 #. Help text to setting on id 30009
 msgctxt "#30010"
